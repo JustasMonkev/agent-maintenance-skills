@@ -8,6 +8,8 @@ Reusable agent skills for common software maintenance, research, and review work
 |---|---|
 | `audit-docs` | Verify documentation claims against the actual codebase. |
 | `be-ambitious` | Choose a stronger outcome, evidence, or cross-disciplinary method without expanding scope. |
+| `catchup` | Check a stale thread or branch against live state, then drop it or bring it up to date with a short brief. |
+| `doc-diff` | Polish the names and inline docs in a diff to public developer documentation quality, with Go as the main target. |
 | `finish-with-evidence` | Turn rough requests into bounded work with observable checks and evidence-backed completion. |
 | `grade-skill` | Evaluate an agent skill with a rubric and realistic task prompts. |
 | `lean-first` | Predict contract bugs in consequential state logic, triage by reading, and check a small Lean model only where it pays. |
@@ -15,6 +17,7 @@ Reusable agent skills for common software maintenance, research, and review work
 | `prevent-mistakes` | Catch avoidable implementation mistakes before review: understand first, name risks, make the smallest correct change, verify the actual claim. |
 | `prior-art-search` | Search for existing projects and libraries before building something new. |
 | `security-scan-sharded` | Coordinate a sharded security review and validate findings. |
+| `trim-diff` | Simplify a diff to net less code, then retest it with three parallel sub-agents. |
 | `update-deps-verify` | Update dependencies in safe batches with verification after each batch. |
 
 
